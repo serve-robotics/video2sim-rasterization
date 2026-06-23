@@ -18,6 +18,7 @@ setup(
     name="diff_gauss",
     packages=['diff_gauss'],
     version="0.0.1",
+    install_requires=["torch>=2.4.0"],
     ext_modules=[
         CUDAExtension(
             name="diff_gauss._C",
